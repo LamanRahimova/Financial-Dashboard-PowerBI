@@ -1,25 +1,12 @@
-# OS files
+# Operating system files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Temporary files
-*.tmp
-*.temp
+# Office and Power BI temporary / lock files
 ~$*
+*.tmp
 
-# Power BI cache
-.pbi/
-
-# Excel temp files
-~$*.xlsx
-~$*.xls
-
-# VS Code
-.vscode/
-
-# Python (if used for data scripts later)
-__pycache__/
-*.py[cod]
-.env
-venv/
+# Power BI Project (.pbip) local files, if the report is saved in that format
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
